@@ -1,0 +1,1156 @@
+2026-04-26 09:33:01,315 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 09:36:29,730 - server.server_utils - INFO - Received WebSocket message: start {"task":"Explain AI like I’m 10\n","report_t...
+2026-04-26 09:36:29,731 - server.server_utils - INFO - Processing start command
+2026-04-26 09:36:37,501 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:36:37,508 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:36:38,534 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:36:38,538 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:36:40,577 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:36:40,579 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:36:44,586 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:36:44,593 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:36:52,882 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:36:52,883 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:01,145 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:01,148 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:09,429 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:09,436 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:17,728 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:17,732 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:26,012 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:26,016 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:34,278 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:34,283 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:34,284 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:37:34,289 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 45, in choose_agent
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 135, in create_chat_completion
+    raise RuntimeError(f"Failed to get response from {llm_provider} API") from last_exception
+RuntimeError: Failed to get response from openai API
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 79, in handle_json_error
+    agent_dict = json_repair.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 125, in loads
+    return repair_json(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 90, in repair_json
+    parsed_json = json.load(json_fd) if json_fd else json.loads(json_str)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+2026-04-26 09:37:34,361 - gpt_researcher.actions.agent_creator - INFO - No valid JSON found in LLM response. Falling back to default agent.
+2026-04-26 09:37:34,372 - research - INFO - Starting research for query: Explain AI like I’m 10
+
+2026-04-26 09:37:34,373 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 09:37:34,424 - research - INFO - Using web search with all configured retrievers
+2026-04-26 09:37:34,425 - research - INFO - Starting web search for query: Explain AI like I’m 10
+
+2026-04-26 09:37:36,519 - research - INFO - Initial search results obtained: 9 results
+2026-04-26 09:37:36,560 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:36,565 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:37,576 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:37,578 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:39,592 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:39,594 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:43,618 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:43,623 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:37:51,901 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:37:51,906 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:00,167 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:00,170 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:08,464 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:08,467 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:16,764 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:16,767 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:25,078 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:25,080 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:33,349 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:33,351 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:33,353 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:38:33,366 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from openai API. Retrying with max_tokens=4000.
+2026-04-26 09:38:33,366 - gpt_researcher.actions.query_processing - WARNING - See https://github.com/assafelovic/gpt-researcher/issues/1022
+2026-04-26 09:38:33,382 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:33,385 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:34,415 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:34,417 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:36,444 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:36,448 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:40,444 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:40,447 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:48,744 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:48,747 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:38:57,041 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:38:57,045 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:05,321 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:05,325 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:13,634 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:13,638 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:21,913 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:21,918 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:30,217 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:30,220 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:30,220 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:39:30,228 - gpt_researcher.actions.query_processing - WARNING - Retrying with max_tokens=4000 failed.
+2026-04-26 09:39:30,229 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from openai API. Falling back to smart LLM.
+2026-04-26 09:39:30,247 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:30,251 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:31,284 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:31,286 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:33,289 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:33,292 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:37,306 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:37,310 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:45,613 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:45,619 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:39:53,928 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:39:53,931 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:40:02,201 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:40:02,206 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:40:10,502 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:40:10,509 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:40:18,805 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:40:18,806 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:40:27,106 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:40:27,113 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:40:27,116 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:40:27,133 - server.server_utils - ERROR - Error running task: Failed to get response from openai API
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 333, in safe_run
+    await awaitable
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 159, in handle_start_command
+    report = await manager.start_streaming(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 108, in start_streaming
+    report = await run_agent(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 184, in run_agent
+    report = await researcher.run()
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\report_type\basic_report\basic_report.py", line 73, in run
+    await self.gpt_researcher.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\agent.py", line 380, in conduct_research
+    self.context = await self.research_conductor.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 151, in conduct_research
+    research_data = await self._get_context_by_web_search(self.researcher.query, [], self.researcher.query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 330, in _get_context_by_web_search
+    sub_queries = await self.plan_research(query, query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 75, in plan_research
+    outline = await plan_research_outline(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 159, in plan_research_outline
+    sub_queries = await generate_sub_queries(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 99, in generate_sub_queries
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 135, in create_chat_completion
+    raise RuntimeError(f"Failed to get response from {llm_provider} API") from last_exception
+RuntimeError: Failed to get response from openai API
+
+2026-04-26 09:42:28,911 - server.server_utils - ERROR - WebSocket error: (1012, None)
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1012, None)
+
+2026-04-26 09:42:28,992 - backend.server.app - INFO - Research API shutting down
+2026-04-26 09:44:07,570 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 09:46:07,906 - server.server_utils - INFO - Received WebSocket message: start {"task":"Explain AI like I’m 10”","report_ty...
+2026-04-26 09:46:07,907 - server.server_utils - INFO - Processing start command
+2026-04-26 09:46:12,986 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:12,990 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:14,008 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:14,010 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:16,039 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:16,041 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:20,072 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:20,074 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:28,337 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:28,339 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:36,611 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:36,615 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:44,907 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:44,911 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:46:53,165 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:46:53,168 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:01,460 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:01,465 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:09,749 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:09,751 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:09,755 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:47:09,756 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 45, in choose_agent
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 135, in create_chat_completion
+    raise RuntimeError(f"Failed to get response from {llm_provider} API") from last_exception
+RuntimeError: Failed to get response from openai API
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 79, in handle_json_error
+    agent_dict = json_repair.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 125, in loads
+    return repair_json(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 90, in repair_json
+    parsed_json = json.load(json_fd) if json_fd else json.loads(json_str)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+2026-04-26 09:47:09,774 - gpt_researcher.actions.agent_creator - INFO - No valid JSON found in LLM response. Falling back to default agent.
+2026-04-26 09:47:09,779 - research - INFO - Starting research for query: Explain AI like I’m 10”
+2026-04-26 09:47:09,780 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 09:47:09,823 - research - INFO - Using web search with all configured retrievers
+2026-04-26 09:47:09,824 - research - INFO - Starting web search for query: Explain AI like I’m 10”
+2026-04-26 09:47:11,616 - research - INFO - Initial search results obtained: 9 results
+2026-04-26 09:47:11,654 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:11,659 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:12,665 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:12,667 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:14,687 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:14,690 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:18,696 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:18,698 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:26,979 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:26,984 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:35,279 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:35,283 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:43,542 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:43,544 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:47:51,831 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:47:51,834 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:00,114 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:00,118 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:08,412 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:08,415 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:08,420 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:48:08,421 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from openai API. Retrying with max_tokens=4000.
+2026-04-26 09:48:08,424 - gpt_researcher.actions.query_processing - WARNING - See https://github.com/assafelovic/gpt-researcher/issues/1022
+2026-04-26 09:48:08,443 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:08,447 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:09,469 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:09,471 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:11,494 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:11,497 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:15,521 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:15,523 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:23,822 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:23,828 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:32,113 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:32,116 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:40,384 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:40,386 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:48,668 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:48,673 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:48:56,959 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:48:56,964 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:05,280 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:05,284 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:05,286 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:49:05,291 - gpt_researcher.actions.query_processing - WARNING - Retrying with max_tokens=4000 failed.
+2026-04-26 09:49:05,292 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from openai API. Falling back to smart LLM.
+2026-04-26 09:49:05,313 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:05,315 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:06,346 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:06,347 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:08,363 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:08,365 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:12,386 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:12,389 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:20,688 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:20,693 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:28,957 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:28,959 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:37,221 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:37,223 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:45,486 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:45,489 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:49:53,777 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:49:53,779 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:50:02,066 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 09:50:02,069 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 09:50:02,072 - root - ERROR - Failed to get response from openai API
+2026-04-26 09:50:02,085 - server.server_utils - ERROR - Error running task: Failed to get response from openai API
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 333, in safe_run
+    await awaitable
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 159, in handle_start_command
+    report = await manager.start_streaming(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 108, in start_streaming
+    report = await run_agent(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 184, in run_agent
+    report = await researcher.run()
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\report_type\basic_report\basic_report.py", line 73, in run
+    await self.gpt_researcher.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\agent.py", line 380, in conduct_research
+    self.context = await self.research_conductor.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 151, in conduct_research
+    research_data = await self._get_context_by_web_search(self.researcher.query, [], self.researcher.query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 330, in _get_context_by_web_search
+    sub_queries = await self.plan_research(query, query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 75, in plan_research
+    outline = await plan_research_outline(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 159, in plan_research_outline
+    sub_queries = await generate_sub_queries(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 99, in generate_sub_queries
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 135, in create_chat_completion
+    raise RuntimeError(f"Failed to get response from {llm_provider} API") from last_exception
+RuntimeError: Failed to get response from openai API
+
+2026-04-26 09:56:31,665 - server.server_utils - ERROR - WebSocket error: (1012, None)
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1012, None)
+
+2026-04-26 09:56:31,756 - backend.server.app - INFO - Research API shutting down
+2026-04-26 10:06:11,437 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 10:09:59,378 - server.server_utils - INFO - Received WebSocket message: start {"task":"Explain AI like I’m 10","report_typ...
+2026-04-26 10:09:59,379 - server.server_utils - INFO - Processing start command
+2026-04-26 10:10:04,225 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:04,230 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:05,260 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:05,265 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:07,275 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:07,277 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:11,291 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:11,295 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:19,586 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:19,588 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:27,852 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:27,854 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:36,152 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:36,154 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:44,415 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:44,417 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:10:52,710 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:10:52,716 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:01,013 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:01,016 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:01,016 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:11:01,017 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 89, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 45, in choose_agent
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 119, in create_chat_completion
+    raise RuntimeError("Failed to get response from OLLAMA API") from last_exception
+RuntimeError: Failed to get response from OLLAMA API
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 79, in handle_json_error
+    agent_dict = json_repair.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 125, in loads
+    return repair_json(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 90, in repair_json
+    parsed_json = json.load(json_fd) if json_fd else json.loads(json_str)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+2026-04-26 10:11:01,035 - gpt_researcher.actions.agent_creator - INFO - No valid JSON found in LLM response. Falling back to default agent.
+2026-04-26 10:11:01,041 - research - INFO - Starting research for query: Explain AI like I’m 10
+2026-04-26 10:11:01,042 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 10:11:01,090 - research - INFO - Using web search with all configured retrievers
+2026-04-26 10:11:01,090 - research - INFO - Starting web search for query: Explain AI like I’m 10
+2026-04-26 10:11:02,764 - research - INFO - Initial search results obtained: 9 results
+2026-04-26 10:11:02,801 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:02,807 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:03,840 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:03,843 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:05,866 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:05,870 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:09,881 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:09,883 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:18,168 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:18,171 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:26,470 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:26,474 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:34,750 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:34,753 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:43,034 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:43,037 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:51,328 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:51,332 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:59,611 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:59,615 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:11:59,615 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:11:59,621 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from OLLAMA API. Retrying with max_tokens=4000.
+2026-04-26 10:11:59,622 - gpt_researcher.actions.query_processing - WARNING - See https://github.com/assafelovic/gpt-researcher/issues/1022
+2026-04-26 10:11:59,640 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:11:59,643 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:00,659 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:00,663 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:02,664 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:02,667 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:06,677 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:06,680 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:14,943 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:14,946 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:23,235 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:23,237 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:31,517 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:31,519 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:39,806 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:39,809 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:48,097 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:48,099 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:56,380 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:56,382 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:56,382 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:12:56,386 - gpt_researcher.actions.query_processing - WARNING - Retrying with max_tokens=4000 failed.
+2026-04-26 10:12:56,386 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from OLLAMA API. Falling back to smart LLM.
+2026-04-26 10:12:56,403 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:56,408 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:57,428 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:57,430 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:12:59,449 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:12:59,453 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:03,488 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:03,491 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:11,742 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:11,745 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:20,017 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:20,020 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:28,290 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:28,293 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:36,590 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:36,592 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:44,880 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:44,884 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:53,130 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:13:53,134 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:13:53,137 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:13:53,143 - server.server_utils - ERROR - Error running task: Failed to get response from OLLAMA API
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 89, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 333, in safe_run
+    await awaitable
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 159, in handle_start_command
+    report = await manager.start_streaming(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 108, in start_streaming
+    report = await run_agent(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 184, in run_agent
+    report = await researcher.run()
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\report_type\basic_report\basic_report.py", line 73, in run
+    await self.gpt_researcher.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\agent.py", line 380, in conduct_research
+    self.context = await self.research_conductor.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 151, in conduct_research
+    research_data = await self._get_context_by_web_search(self.researcher.query, [], self.researcher.query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 330, in _get_context_by_web_search
+    sub_queries = await self.plan_research(query, query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 75, in plan_research
+    outline = await plan_research_outline(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 159, in plan_research_outline
+    sub_queries = await generate_sub_queries(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 99, in generate_sub_queries
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 119, in create_chat_completion
+    raise RuntimeError("Failed to get response from OLLAMA API") from last_exception
+RuntimeError: Failed to get response from OLLAMA API
+
+2026-04-26 10:15:31,430 - server.server_utils - ERROR - WebSocket error: (1012, None)
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1012, None)
+
+2026-04-26 10:15:31,520 - backend.server.app - INFO - Research API shutting down
+2026-04-26 10:25:58,301 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 10:27:57,917 - server.server_utils - INFO - Received WebSocket message: start {"task":"What is 2 + 2?","report_type":"rese...
+2026-04-26 10:27:57,918 - server.server_utils - INFO - Processing start command
+2026-04-26 10:28:04,877 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:04,881 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:05,895 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:05,900 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:07,924 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:07,927 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:11,950 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:11,956 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:20,228 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:20,232 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:28,527 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:28,531 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:36,806 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:36,809 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:45,106 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:45,110 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:28:53,401 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:28:53,404 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:01,686 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:01,692 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:01,696 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:29:01,698 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 45, in choose_agent
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 136, in create_chat_completion
+    raise RuntimeError("Failed to get response from OLLAMA API") from last_exception
+RuntimeError: Failed to get response from OLLAMA API
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 79, in handle_json_error
+    agent_dict = json_repair.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 125, in loads
+    return repair_json(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\json_repair\json_repair.py", line 90, in repair_json
+    parsed_json = json.load(json_fd) if json_fd else json.loads(json_str)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType
+2026-04-26 10:29:01,718 - gpt_researcher.actions.agent_creator - INFO - No valid JSON found in LLM response. Falling back to default agent.
+2026-04-26 10:29:01,719 - research - INFO - Starting research for query: What is 2 + 2?
+2026-04-26 10:29:01,720 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 10:29:01,780 - research - INFO - Using web search with all configured retrievers
+2026-04-26 10:29:01,781 - research - INFO - Starting web search for query: What is 2 + 2?
+2026-04-26 10:29:04,569 - research - INFO - Initial search results obtained: 10 results
+2026-04-26 10:29:04,624 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:04,631 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:05,639 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:05,642 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:07,662 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:07,666 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:11,687 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:11,688 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:19,967 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:19,972 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:28,270 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:28,281 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:36,568 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:36,579 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:44,831 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:44,835 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:29:53,132 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:29:53,140 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:01,407 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:01,410 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:01,411 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:30:01,412 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from OLLAMA API. Retrying with max_tokens=4000.
+2026-04-26 10:30:01,415 - gpt_researcher.actions.query_processing - WARNING - See https://github.com/assafelovic/gpt-researcher/issues/1022
+2026-04-26 10:30:01,433 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:01,436 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:02,457 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:02,460 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:04,474 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:04,477 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:08,488 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:08,492 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:16,763 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:16,768 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:25,218 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:25,222 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:33,497 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:33,500 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:41,798 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:41,802 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:50,092 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:50,095 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:58,383 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:58,387 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'o4-mini' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:58,388 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:30:58,390 - gpt_researcher.actions.query_processing - WARNING - Retrying with max_tokens=4000 failed.
+2026-04-26 10:30:58,391 - gpt_researcher.actions.query_processing - WARNING - Error with strategic LLM: Failed to get response from OLLAMA API. Falling back to smart LLM.
+2026-04-26 10:30:58,410 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:58,412 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 1/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:30:59,434 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:30:59,438 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 2/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:01,454 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:01,457 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 3/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:05,478 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:05,480 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 4/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:13,771 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:13,777 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 5/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:22,040 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:22,044 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 6/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:30,316 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:30,318 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 7/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:38,633 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:38,638 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 8/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:46,912 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:46,915 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 9/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:55,151 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 10:31:55,154 - gpt_researcher.utils.llm - WARNING - LLM request failed (attempt 10/10): Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+2026-04-26 10:31:55,157 - root - ERROR - Failed to get response from OLLAMA API
+2026-04-26 10:31:55,163 - server.server_utils - ERROR - Error running task: Failed to get response from OLLAMA API
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 105, in create_chat_completion
+    response = await provider.get_chat_response(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\llm_provider\generic\base.py", line 287, in get_chat_response
+    output = await self.llm.ainvoke(messages, **kwargs)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 494, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1760, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 1718, in agenerate
+    raise exceptions[0]
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_core\language_models\chat_models.py", line 2053, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1925, in _agenerate
+    _handle_openai_api_error(e)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\langchain_openai\chat_models\base.py", line 1918, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\resources\chat\completions\completions.py", line 2714, in create
+    return await self._post(
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\openai\_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': "model 'gpt-4.1' not found", 'type': 'not_found_error', 'param': None, 'code': None}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 333, in safe_run
+    await awaitable
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 159, in handle_start_command
+    report = await manager.start_streaming(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 108, in start_streaming
+    report = await run_agent(
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\websocket_manager.py", line 184, in run_agent
+    report = await researcher.run()
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\report_type\basic_report\basic_report.py", line 73, in run
+    await self.gpt_researcher.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\agent.py", line 380, in conduct_research
+    self.context = await self.research_conductor.conduct_research()
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 151, in conduct_research
+    research_data = await self._get_context_by_web_search(self.researcher.query, [], self.researcher.query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 330, in _get_context_by_web_search
+    sub_queries = await self.plan_research(query, query_domains)
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\skills\researcher.py", line 75, in plan_research
+    outline = await plan_research_outline(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 159, in plan_research_outline
+    sub_queries = await generate_sub_queries(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\query_processing.py", line 99, in generate_sub_queries
+    response = await create_chat_completion(
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\utils\llm.py", line 136, in create_chat_completion
+    raise RuntimeError("Failed to get response from OLLAMA API") from last_exception
+RuntimeError: Failed to get response from OLLAMA API
+
+2026-04-26 10:32:12,018 - server.server_utils - ERROR - WebSocket error: (1012, None)
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1012, None)
+
+2026-04-26 10:32:12,132 - backend.server.app - INFO - Research API shutting down
+2026-04-26 10:33:26,946 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 10:35:00,435 - server.server_utils - INFO - Received WebSocket message: start {"task":"what is 2+2\n","report_type":"resea...
+2026-04-26 10:35:00,436 - server.server_utils - INFO - Processing start command
+2026-04-26 10:36:59,413 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 10:38:05,708 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: AttributeError: 'list' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 58, in choose_agent
+    agent_dict = json.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 5 column 1 (char 259)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 80, in handle_json_error
+    if agent_dict.get("server") and agent_dict.get("agent_role_prompt"):
+AttributeError: 'list' object has no attribute 'get'
+2026-04-26 10:41:17,785 - research - INFO - Starting research for query: what is 2+2
+
+2026-04-26 10:41:17,858 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 10:41:17,898 - research - INFO - Using web search with all configured retrievers
+2026-04-26 10:41:17,898 - research - INFO - Starting web search for query: what is 2+2
+
+2026-04-26 10:41:19,816 - research - INFO - Initial search results obtained: 10 results
+2026-04-26 10:46:27,205 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 10:52:04,130 - research - INFO - Research outline planned: ['what is 2+2 in math', 'different interpretations of 2+2 in math', 'what is 2+2 according to mathematical rules']
+2026-04-26 10:52:04,133 - research - INFO - Generated sub-queries: ['what is 2+2 in math', 'different interpretations of 2+2 in math', 'what is 2+2 according to mathematical rules']
+2026-04-26 10:52:04,306 - server.server_utils - ERROR - WebSocket error: (1012, None)
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1012, None)
+
+2026-04-26 10:52:04,309 - server.server_utils - INFO - Task cancelled.
+2026-04-26 10:52:04,396 - backend.server.app - INFO - Research API shutting down
+2026-04-26 10:52:16,055 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 10:52:31,691 - backend.server.app - INFO - GPT Researcher API ready - local mode (no database persistence)
+2026-04-26 10:53:11,836 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 10:54:24,169 - server.server_utils - INFO - Received WebSocket message: start {"task":"what is the addition result of 2 + ...
+2026-04-26 10:54:24,172 - server.server_utils - INFO - Processing start command
+2026-04-26 10:56:53,561 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 10:56:54,932 - research - INFO - Starting research for query: what is the addition result of 2 + 2
+
+2026-04-26 10:56:54,933 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 10:56:54,991 - research - INFO - Using web search with all configured retrievers
+2026-04-26 10:56:54,994 - research - INFO - Starting web search for query: what is the addition result of 2 + 2
+
+2026-04-26 10:56:57,284 - research - INFO - Initial search results obtained: 9 results
+2026-04-26 11:01:40,734 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:01:40,741 - research - INFO - Research outline planned: ['what is the result of 2 + 2', 'addition of 2 and 2 calculation', 'simple arithmetic problem solution 2 plus 2']
+2026-04-26 11:01:40,741 - research - INFO - Generated sub-queries: ['what is the result of 2 + 2', 'addition of 2 and 2 calculation', 'simple arithmetic problem solution 2 plus 2']
+2026-04-26 11:01:42,031 - research - INFO - Scraped data size: 1
+2026-04-26 11:01:42,045 - research - INFO - Web content found for sub-query: 190 chars
+2026-04-26 11:01:42,046 - research - INFO - Combined context for 'what is the addition result of 2 + 2
+': 189 total chars
+2026-04-26 11:01:42,047 - research - INFO - Combined context for 'what is the addition result of 2 + 2
+': 189 chars
+2026-04-26 11:01:42,564 - research - INFO - Scraped data size: 1
+2026-04-26 11:01:42,579 - research - INFO - Web content found for sub-query: 176 chars
+2026-04-26 11:01:42,579 - research - INFO - Combined context for 'what is the result of 2 + 2': 175 total chars
+2026-04-26 11:01:42,580 - research - INFO - Combined context for 'what is the result of 2 + 2': 175 chars
+2026-04-26 11:01:42,687 - research - INFO - Scraped data size: 1
+2026-04-26 11:01:42,712 - research - INFO - Web content found for sub-query: 158 chars
+2026-04-26 11:01:42,712 - research - INFO - Combined context for 'simple arithmetic problem solution 2 plus 2': 157 total chars
+2026-04-26 11:01:42,714 - research - INFO - Combined context for 'simple arithmetic problem solution 2 plus 2': 157 chars
+2026-04-26 11:01:42,919 - research - INFO - Scraped data size: 1
+2026-04-26 11:01:42,947 - research - INFO - Web content found for sub-query: 180 chars
+2026-04-26 11:01:42,948 - research - INFO - Combined context for 'addition of 2 and 2 calculation': 179 total chars
+2026-04-26 11:01:42,951 - research - INFO - Combined context for 'addition of 2 and 2 calculation': 179 chars
+2026-04-26 11:01:42,982 - research - INFO - Gathered context from 4 sub-queries
+2026-04-26 11:01:42,982 - research - INFO - Combined context size: 703
+2026-04-26 11:01:43,016 - research - INFO - Research completed. Context size: 703
+2026-04-26 11:05:46,222 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:23:34,910 - server.server_utils - ERROR - WebSocket error: (<CloseCode.NO_STATUS_RCVD: 1005>, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (<CloseCode.NO_STATUS_RCVD: 1005>, '')
+
+2026-04-26 11:34:28,463 - server.server_utils - INFO - Received WebSocket message: start {"task":"how ai agent can help me to become ...
+2026-04-26 11:34:28,466 - server.server_utils - INFO - Processing start command
+2026-04-26 11:34:51,515 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 11:34:51,524 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 11:37:46,355 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 11:37:46,383 - server.server_utils - INFO - Task cancelled.
+2026-04-26 11:39:31,851 - server.server_utils - INFO - Received WebSocket message: start {"task":"how ai agent can help me becoming g...
+2026-04-26 11:39:31,851 - server.server_utils - INFO - Processing start command
+2026-04-26 11:45:08,671 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:45:08,677 - research - INFO - Starting research for query: how ai agent can help me becoming good ai engineer and machine learning engineer
+2026-04-26 11:45:08,677 - research - INFO - Active retrievers: ['TavilySearch']
+2026-04-26 11:45:08,716 - research - INFO - Using web search with all configured retrievers
+2026-04-26 11:45:08,716 - research - INFO - Starting web search for query: how ai agent can help me becoming good ai engineer and machine learning engineer
+2026-04-26 11:45:10,991 - research - INFO - Initial search results obtained: 10 results
+2026-04-26 11:57:23,080 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:57:23,098 - research - INFO - Research outline planned: ['How do AI agents assist in developing AI engineering skills?', 'What are the best practices for using AI agents in machine learning workflows?', 'Can AI agents improve my productivity as an AI engineer or machine learning engineer?']
+2026-04-26 11:57:23,100 - research - INFO - Generated sub-queries: ['How do AI agents assist in developing AI engineering skills?', 'What are the best practices for using AI agents in machine learning workflows?', 'Can AI agents improve my productivity as an AI engineer or machine learning engineer?']
+2026-04-26 11:57:24,224 - research - INFO - Scraped data size: 2
+2026-04-26 11:57:24,250 - research - INFO - Web content found for sub-query: 951 chars
+2026-04-26 11:57:24,251 - research - INFO - Combined context for 'how ai agent can help me becoming good ai engineer and machine learning engineer': 950 total chars
+2026-04-26 11:57:24,253 - research - INFO - Combined context for 'how ai agent can help me becoming good ai engineer and machine learning engineer': 950 chars
+2026-04-26 11:57:25,054 - research - INFO - Scraped data size: 2
+2026-04-26 11:57:25,077 - research - INFO - Web content found for sub-query: 359 chars
+2026-04-26 11:57:25,078 - research - INFO - Combined context for 'How do AI agents assist in developing AI engineering skills?': 358 total chars
+2026-04-26 11:57:25,079 - research - INFO - Combined context for 'How do AI agents assist in developing AI engineering skills?': 358 chars
+2026-04-26 11:57:25,251 - research - INFO - Scraped data size: 2
+2026-04-26 11:57:25,282 - research - INFO - Web content found for sub-query: 1501 chars
+2026-04-26 11:57:25,283 - research - INFO - Combined context for 'Can AI agents improve my productivity as an AI engineer or machine learning engineer?': 1500 total chars
+2026-04-26 11:57:25,286 - research - INFO - Combined context for 'Can AI agents improve my productivity as an AI engineer or machine learning engineer?': 1500 chars
+2026-04-26 11:57:25,426 - research - INFO - Scraped data size: 2
+2026-04-26 11:57:25,450 - research - INFO - Web content found for sub-query: 353 chars
+2026-04-26 11:57:25,451 - research - INFO - Combined context for 'What are the best practices for using AI agents in machine learning workflows?': 352 total chars
+2026-04-26 11:57:25,452 - research - INFO - Combined context for 'What are the best practices for using AI agents in machine learning workflows?': 352 chars
+2026-04-26 11:57:25,479 - research - INFO - Gathered context from 4 sub-queries
+2026-04-26 11:57:25,479 - research - INFO - Combined context size: 3163
+2026-04-26 11:57:25,509 - research - INFO - Research completed. Context size: 3163
+2026-04-26 12:01:02,751 - server.server_utils - ERROR - WebSocket error: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+
+2026-04-26 12:01:02,775 - server.server_utils - INFO - Task cancelled.
+2026-04-26 12:05:19,663 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 12:08:54,661 - server.server_utils - INFO - Received WebSocket message: start {"task":"how automation help in machine lear...
+2026-04-26 12:08:54,661 - server.server_utils - INFO - Processing start command
+2026-04-26 12:14:39,241 - server.server_utils - ERROR - WebSocket error: (<CloseCode.NO_STATUS_RCVD: 1005>, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (<CloseCode.NO_STATUS_RCVD: 1005>, '')
+
+2026-04-26 12:14:39,315 - server.server_utils - INFO - Task cancelled.
+2026-04-26 12:15:06,138 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 12:15:06,158 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
+2026-04-26 12:17:01,064 - server.server_utils - INFO - Received WebSocket message: start {"task":"can you creat navnav.py file in my ...
+2026-04-26 12:17:01,066 - server.server_utils - INFO - Processing start command
+2026-04-26 12:19:21,324 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 12:19:21,330 - gpt_researcher.actions.agent_creator - WARNING - Failed to parse agent JSON with json_repair: AttributeError: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 58, in choose_agent
+    agent_dict = json.loads(response)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\gpt_researcher\actions\agent_creator.py", line 80, in handle_json_error
+    if agent_dict.get("server") and agent_dict.get("agent_role_prompt"):
+AttributeError: 'str' object has no attribute 'get'
+2026-04-26 12:19:21,340 - gpt_researcher.actions.agent_creator - INFO - No valid JSON found in LLM response. Falling back to default agent.
+2026-04-26 12:19:21,341 - research - INFO - Starting research for query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,342 - research - INFO - Active retrievers: ['TavilySearch', 'MCPRetriever']
+2026-04-26 12:19:21,391 - research - INFO - MCP retrievers configured and will be used with standard research flow
+2026-04-26 12:19:21,391 - research - INFO - Using web search with all configured retrievers
+2026-04-26 12:19:21,393 - research - INFO - Starting web search for query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,398 - research - INFO - MCP fast strategy: Running once with original query
+2026-04-26 12:19:21,424 - research - INFO - Executing MCP research for query 1/1: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,424 - research - INFO - Executing MCP research with MCPRetriever for query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,699 - gpt_researcher.retrievers.mcp.retriever - INFO - MCPRetriever.search called for query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,705 - gpt_researcher.retrievers.mcp.retriever - INFO - MCPRetriever.search_async called for query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:19:21,891 - gpt_researcher.mcp.client - INFO - Creating MCP client for 1 server(s)
+2026-04-26 12:19:46,921 - gpt_researcher.mcp.client - ERROR - Error getting MCP tools: unhandled errors in a TaskGroup (1 sub-exception)
+2026-04-26 12:19:47,601 - research - INFO - No results returned from MCP research with MCPRetriever
+2026-04-26 12:19:47,628 - research - INFO - MCP results cached: 0 total context entries
+2026-04-26 12:19:49,608 - research - INFO - Initial search results obtained: 10 results
+2026-04-26 12:19:49,631 - gpt_researcher.actions.query_processing - INFO - Using MCP with other retrievers - generating sub-queries for non-MCP retrievers
+2026-04-26 12:25:57,444 - httpx - INFO - HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 12:25:57,455 - research - INFO - Research outline planned: ['create navnav.py file desktop python', 'write 2+2 in python script and save', 'python create new file desktop directory']
+2026-04-26 12:25:57,456 - research - INFO - Generated sub-queries: ['create navnav.py file desktop python', 'write 2+2 in python script and save', 'python create new file desktop directory']
+2026-04-26 12:25:57,539 - research - INFO - Reused 0 cached MCP results for sub-query: create navnav.py file desktop python
+2026-04-26 12:25:57,595 - research - INFO - Reused 0 cached MCP results for sub-query: write 2+2 in python script and save
+2026-04-26 12:25:57,642 - research - INFO - Reused 0 cached MCP results for sub-query: python create new file desktop directory
+2026-04-26 12:25:57,690 - research - INFO - Reused 0 cached MCP results for sub-query: can you creat navnav.py file in my desktop and write2+2 there and save
+2026-04-26 12:25:58,595 - research - INFO - Scraped data size: 5
+2026-04-26 12:25:58,624 - research - INFO - Web content found for sub-query: 872 chars
+2026-04-26 12:25:58,625 - research - INFO - Combined context for 'can you creat navnav.py file in my desktop and write2+2 there and save': 871 total chars
+2026-04-26 12:25:58,627 - research - INFO - Combined context for 'can you creat navnav.py file in my desktop and write2+2 there and save': 871 chars
+2026-04-26 12:25:59,346 - research - INFO - Scraped data size: 5
+2026-04-26 12:25:59,373 - research - INFO - Web content found for sub-query: 2945 chars
+2026-04-26 12:25:59,374 - research - INFO - Combined context for 'create navnav.py file desktop python': 2944 total chars
+2026-04-26 12:25:59,376 - research - INFO - Combined context for 'create navnav.py file desktop python': 2944 chars
+2026-04-26 12:25:59,524 - research - INFO - Scraped data size: 5
+2026-04-26 12:25:59,577 - research - INFO - Web content found for sub-query: 4795 chars
+2026-04-26 12:25:59,577 - research - INFO - Combined context for 'python create new file desktop directory': 4794 total chars
+2026-04-26 12:25:59,580 - research - INFO - Combined context for 'python create new file desktop directory': 4794 chars
+2026-04-26 12:25:59,726 - gpt_researcher.scraper.scraper - INFO - 
+=== Using BeautifulSoupScraper ===
+2026-04-26 12:26:00,974 - gpt_researcher.scraper.scraper - INFO - 
+Title: How do you write and save in Python? / How to save a Python Program (Tutorial - 3) - YouTube
+2026-04-26 12:26:00,974 - gpt_researcher.scraper.scraper - INFO - Content length: 238 characters
+2026-04-26 12:26:00,977 - gpt_researcher.scraper.scraper - INFO - Number of images: 0
+2026-04-26 12:26:00,980 - gpt_researcher.scraper.scraper - INFO - URL: https://www.youtube.com/watch?v=ly534o973sE
+2026-04-26 12:26:00,981 - gpt_researcher.scraper.scraper - INFO - ==================================================
+2026-04-26 12:26:01,070 - research - INFO - Scraped data size: 5
+2026-04-26 12:26:01,101 - research - INFO - Web content found for sub-query: 1926 chars
+2026-04-26 12:26:01,102 - research - INFO - Combined context for 'write 2+2 in python script and save': 1925 total chars
+2026-04-26 12:26:01,105 - research - INFO - Combined context for 'write 2+2 in python script and save': 1925 chars
+2026-04-26 12:26:01,137 - research - INFO - Gathered context from 4 sub-queries
+2026-04-26 12:26:01,137 - research - INFO - Combined context size: 10537
+2026-04-26 12:26:01,172 - research - INFO - Research completed. Context size: 10537
+2026-04-26 12:46:29,422 - server.server_utils - ERROR - WebSocket error: (1001, '')
+Traceback (most recent call last):
+  File "C:\Users\ABC\Desktop\gpt-researcher\backend\server\server_utils.py", line 352, in handle_websocket_communication
+    data = await websocket.receive_text()
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 120, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\ABC\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 114, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (1001, '')
+
